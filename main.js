@@ -76,3 +76,4 @@ ScrollReveal().reveal(".order_card",{
 ScrollReveal().reveal(".event_content",{
     duration: 1000,
 });
+console.log("hello")
